@@ -1,9 +1,9 @@
 pipeline {
     agent any
 
-    tools {
-        maven 'Maven'   // Manage Jenkins > Tools > Maven installations (Name: Maven)
-        jdk   'JDK'     // Manage Jenkins > Tools > JDK installations   (Name: JDK, Java 17)
+        tools {
+        maven 'maven3'
+        jdk   'jdk17'
     }
 
     stages {
