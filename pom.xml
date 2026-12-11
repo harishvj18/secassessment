@@ -13,8 +13,8 @@
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit.version>5.10.2</junit.version>
-        <sonar.projectKey>SimpleCalculator</sonar.projectKey>
-        <sonar.projectName>SimpleCalculator</sonar.projectName>
+       <sonar.projectKey>2-assesment</sonar.projectKey>
+<sonar.projectName>2 assesment</sonar.projectName>
         <sonar.sources>src/main/java</sonar.sources>
         <sonar.tests>src/test/java</sonar.tests>
         <sonar.coverage.jacoco.xmlReportPaths>target/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
